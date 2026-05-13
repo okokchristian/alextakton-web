@@ -543,3 +543,9 @@ min-height: 100vh;
     font-size: 18px;
   }
 }
+.floating-player.dragging {
+  cursor: grabbing;
+}
+.floating-player {
+  will-change: transform;
+}

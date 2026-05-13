@@ -21,18 +21,16 @@ let initialY;
 let xOffset = 0;
 let yOffset = 0;
 
-player.addEventListener('mousedown', dragStart);
-document.addEventListener('mousemove', drag);
-document.addEventListener('mouseup', dragEnd);
+player.addEventListener('pointerdown', dragStart);
+document.addEventListener('pointermove', drag);
+document.addEventListener('pointerup', dragEnd);
 
 function dragStart(e) {
   initialX = e.clientX - xOffset;
   initialY = e.clientY - yOffset;
 
-  if (e.target.closest('.floating-player')) {
-    isDragging = true;
-    player.classList.add('dragging');
-  }
+  isDragging = true;
+  player.classList.add('dragging');
 }
 
 function drag(e) {
@@ -51,9 +49,6 @@ function drag(e) {
 }
 
 function dragEnd() {
-  initialX = currentX;
-  initialY = currentY;
-
   isDragging = false;
   player.classList.remove('dragging');
 }
