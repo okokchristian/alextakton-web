@@ -353,6 +353,11 @@ min-height: 100vh;
   .nav-links {
     gap: 40px;
   }
+
+  .floating-player {
+    right: 20px;
+    bottom: 20px;
+  }
 }
 
 /* --------------- 768 x 1024 (tablet) -------------------*/
@@ -381,7 +386,8 @@ min-height: 100vh;
   }
 
   .banner {
-    padding: 5em 4em;
+    padding: 5em 3em;
+    gap: 30px;
   }
 
   .banner-album {
@@ -389,12 +395,25 @@ min-height: 100vh;
   }
 
   .banner-cover {
-    width: 280px;
-    height: 280px;
+    width: 260px;
+    height: 260px;
+  }
+
+  .floating-player {
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .social-links {
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 20px;
   }
 }
-/* --------------- 320 x 568 (mobile pequeño) -------------------*/
-@media (max-width: 320px) {
+
+/* --------------- 480px (mobile grande) -------------------*/
+@media (max-width: 480px) {
   .navbar {
     flex-direction: column;
     align-items: center;
@@ -409,7 +428,7 @@ min-height: 100vh;
   }
 
   .hero-title {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .hero-sub {
@@ -418,34 +437,81 @@ min-height: 100vh;
   }
 
   .nav-links {
-    gap: 12px;
+    gap: 15px;
     flex-wrap: wrap;
     justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .banner {
+    flex-direction: column;
+    padding: 4em 1.5em 6em;
+    text-align: center;
+    gap: 24px;
+  }
+
+  .banner-cover {
+    width: 220px;
+    height: 220px;
+    margin-right: 0;
+  }
+
+  .banner-album {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  .banner-btns {
+    justify-content: center;
+  }
+
+  .floating-player {
+    right: 15px;
+    bottom: 15px;
+  }
+
+  .social-links {
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 15px;
+  }
+}
+
+/* --------------- 320 x 568 (mobile pequeño) -------------------*/
+@media (max-width: 320px) {
+  .hero-title {
+    font-size: 15px;
+  }
+
+  .hero-sub {
+    font-size: 7px;
   }
 
   .nav-links a {
     font-size: 11px;
   }
 
+  .nav-links {
+    gap: 10px;
+  }
+
   .banner {
-    flex-direction: column;
-    padding: 3em 1.5em 6em;
-    text-align: center;
-    gap: 20px;
+    padding: 3em 1em 6em;
   }
 
   .banner-cover {
     width: 180px;
     height: 180px;
-    margin-right: 0;
   }
 
   .banner-album {
-    font-size: clamp(2rem, 10vw, 3rem);
+    font-size: clamp(2rem, 10vw, 2.8rem);
   }
 
   .banner-btns {
-    justify-content: center;
     flex-direction: column;
     align-items: center;
   }
@@ -459,14 +525,21 @@ min-height: 100vh;
 
   .social-links {
     gap: 12px;
-    flex-wrap: wrap;
-    justify-content: center;
     padding: 0 10px;
   }
 
   .social-links a {
     font-size: 16px;
   }
-}
 
-/* -----------------------------------------------------*
+  .floating-player {
+    right: 10px;
+    bottom: 10px;
+  }
+
+  .player-toggle {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+  }
+}
